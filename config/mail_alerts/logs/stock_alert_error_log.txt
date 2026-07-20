@@ -1,0 +1,1 @@
+[2025-06-25 21:02:52] Low stock alert exception: SMTP Error: data not accepted.
